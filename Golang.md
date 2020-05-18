@@ -14,11 +14,11 @@
 - Declaring multiple variables with type: 
   ```
   var (
-	firstName     string = "John"
-	lastName      string = "Doe"
-	age           int8   = 34
-	peanutAllergy bool   = false
-	startUpTime          = time.Now()
+	firstName     string    = "John"
+	lastName      string    = "Doe"
+	age           int8      = 34
+	peanutAllergy bool      = false
+	startUpTime   time.Time = time.Now()
   )
   ```
 
