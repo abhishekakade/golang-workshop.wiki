@@ -38,7 +38,7 @@
 
 - Type declaration of variables can be skipped. Golang will automatically assign a data type to such variables.
 
-- Variables declared without an explicit initial value are given their **zero values**:-
+- **Zero Values:** Variables declared without an explicit initial value are given their **zero values**:-
 
   `0` for all integer types
 
