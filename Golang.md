@@ -66,3 +66,20 @@
   // Initial value mixed type 
   var name, left, right, top, bottom = "one", 1, 1.5, 2, 2.5 
   ```
+
+### Operators
+
+- **Arithmetic operators**
+  Used for math-related tasks such as addition, subtraction, and multiplication.
+
+- **Comparison operators**
+  Used to compare two values; for example, are they are equal, not equal, less than, or greater than each other. **`==, !=, <, <=, >, >=`**.
+
+- **Logical operators**
+  Used with Boolean values to see whether they are both true, only one is true, or whether a `bool` is false. **`&&, ||, !`**.
+
+- **Address operators**
+  These are used to work with pointers.
+
+- **Receive operators**
+  Used when working with Go channels.
