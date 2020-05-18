@@ -4,7 +4,7 @@
 
 ### Variables
 
-- The first character of the variable name must be a **`letter`** or **`_`**.
+- The first character of the variable name must be a **`letter`** or **`_`**. Go is a UTF-8 compliant language so variable names can contain non-English alphabets.
 
 - `var name string = "John Doe"`
 
