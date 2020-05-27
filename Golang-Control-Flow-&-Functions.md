@@ -3,7 +3,7 @@
 - **`if/else if/else`**
 - **`for loop`**
 - **`switch case`**
-- **`range`**
+- **`range`** - Use **`range`** for **`map`** as **`map`** doesn't necessarily have a number as the `index` or `key`.
 
 ## Functions
 
