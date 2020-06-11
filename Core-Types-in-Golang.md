@@ -29,7 +29,11 @@ Floats split their storage between whole numbers (everything to the left of the 
 
 When you try to initialize a number with a value that's too big for the type we are using, you get an **overflow** error.
 
-If you initialize variables of `int8` (`var a int8 = 125`) and `uint8` (`var b uint8 = 253`) types near their highest possible values and then incremented them by 1 in a loop, you will see that you end up with a negative number for signed integers while the unsigned integer wraps around to `0`.
+`int8` = -128 to 127
+
+`uint8` = 0 to 255
+
+If you initialize variables of `int8` (`var a int8 = 125`) and `uint8` (`var b uint8 = 253`) types near their highest possible values and then incremented them by 1 in a loop, you will see that you end up with a negative number (`int8` -128, -127, -126...) for signed integers while the unsigned integer wraps around to `0` (`uint8` 0, 1, 2...).
 
 You must always consider the maximum possible number for your variable and be sure to have the appropriate type to support that number.
 
