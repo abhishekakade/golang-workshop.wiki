@@ -47,3 +47,8 @@ A rune is a type with enough storage to store a single UTF-8 multi-byte characte
 
 ## Boolean
 
+Variables declared without an explicit initial value are given their zero value. Zero value for Boolean type is **`false`**.
+
+## `nil`
+
+**`nil`** is not a type but a **special value** in Go. It represents an **empty value of no type**. When working with `pointers`, `maps`, and `interfaces`, we need to be sure they are not `nil`. If we try to interact with a `nil` value, our code will crash.
