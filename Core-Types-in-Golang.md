@@ -39,5 +39,11 @@ You must always consider the maximum possible number for your variable and be su
 
 ## Strings
 
+A rune is a type with enough storage to store a single UTF-8 multi-byte character. String literals are encoded using UTF-8. The different encodings use a different number of bytes to encode text. Legacy standards use one byte to encode a single character. UTF-8 uses up to four bytes to encode a single character. When text is in the string type, to allow for this variability, Go stores all `strings` as a `byte` collection. 
+
+**To be able to safely perform operations with text of any kind of encoding, `single-` or `multi-byte`, it should be converted from a `byte` collection to a `rune` collection**.
+
+**Note:** If you don't know the encoding of the text, it's usually safe to convert it to UTF-8. Also, UTF-8 is backward-compatible with single-byte encoded text.
+
 ## Boolean
 
