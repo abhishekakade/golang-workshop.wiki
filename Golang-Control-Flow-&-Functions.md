@@ -23,3 +23,7 @@ func main(){
  fmt.Println(sum(sliceOfInts...))
 }
 ```
+
+## `for` loop
+
+**Note:** Using **`len`** (`array.len()`) in a loop- In other languages, it's not efficient to count the number of elements on each iteration of a loop. In Go, it's okay. The Go runtime tracks the length of the array internally, so it doesn't count the items when you call **`len`**. This feature is also true for the other collection types, that is, `slice` and `map`.
